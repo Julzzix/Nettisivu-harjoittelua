@@ -4,7 +4,7 @@ import json, os, shutil
 import content as c
 
 root = Path(__file__).resolve().parent
-out = root.parent/'docs'
+out = root/'site'
 out.mkdir(exist_ok=True)
 shutil.copytree(root/'assets',out/'assets',dirs_exist_ok=True)
 url = os.getenv('SITE_URL','https://julzzix.github.io/Nettisivu-harjoittelua/').rstrip('/')+'/'
