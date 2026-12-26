@@ -4,10 +4,10 @@ import json, os, shutil
 import content as c
 
 root = Path(__file__).resolve().parent
-out = root/'site'
+out = root.parent/'docs'
 out.mkdir(exist_ok=True)
 shutil.copytree(root/'assets',out/'assets',dirs_exist_ok=True)
-url = os.getenv('SITE_URL','https://aava.example/').rstrip('/')+'/'
+url = os.getenv('SITE_URL','https://julzzix.github.io/Nettisivu-harjoittelua/').rstrip('/')+'/'
 live = os.getenv('PUBLIC_BUILD')=='yes'
 if live and ('aava.example' in url or not url.startswith('https://')):
     raise ValueError('Aseta SITE_URL julkaisua varten.')
@@ -108,6 +108,6 @@ page('yhteys/','Ota yhteyttä','Suunnitellaan kuvaus yhdessä. Kokeile kuvauspyy
 <section id="result" tabindex="-1" hidden><h2>Viestin esikatselu</h2><p></p><strong>Testitila · Viestiä ei lähetetty.</strong></section></form></section>''','aava','ContactPage')
 page('tietosuoja/','Tietosuoja','Miten harjoitussivusto käsittelee tietoja?','''<article class="wrap prose"><h1>Tietosuoja</h1>
 <p>Kyseessä on kuvitteellisen valokuvaajan harjoitussivusto. Käytä lomakkeessa vain keksittyjä tietoja. Esikatselu käsittelee kentät selaimessasi. Sivusto ei lähetä lomaketta palvelimelle eikä tallenna sitä selaimen pysyvään muistiin.</p>
-<p>Sivustolla ei ole analytiikkaa, mainosevästeitä eikä ulkopuolisia upotuksia. Kuvat ja kirjasimet latautuvat samasta palvelusta kuin sivu. Esikatselun ylläpitäjä voi käsitellä kirjautumistietoja ja teknisiä lokitietoja, kuten IP-osoitetta, palvelun tarjoamiseksi.</p></article>''')
+<p>Sivustolla ei ole analytiikkaa, mainosevästeitä eikä ulkopuolisia upotuksia. Kuvat ja kirjasimet latautuvat samasta palvelusta kuin sivu. GitHub Pages ylläpitää sivustoa. GitHub tallentaa vierailijoiden IP-osoitteita tietoturvaa varten. <a class="textlink" href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHubin tietosuojaseloste</a></p></article>''')
 (out/'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{url+p}</loc></url>' for p in pages)+'</urlset>')
-(out/'robots.txt').write_text('User-agent: *\n'+('Allow: /\nSitemap: '+url+'sitemap.xml\n' if live else 'Disallow: /\n'))
+(out/'robots.txt').write_text('User-agent: *\n'+('Allow: /\nSitemap: '+url+'sitemap.xml\n' if live else 'Allow: /\n'))
