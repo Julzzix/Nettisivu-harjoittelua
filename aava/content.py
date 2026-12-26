@@ -30,6 +30,12 @@ about = [
     'Kuvaan ulkoilua, majoitusta ja matkailua Suomessa ja muualla Pohjoismaissa. Haluan, että kuvasta tunnistaa paikan vielä sittenkin, kun saapuu itse perille.'
 ]
 articles = [
+    ('kameran-edessa','Mitä teen käsilläni?','Kentältä','aava',
+    'Kun siirryn kameran takaa sen eteen, ensimmäinen kysymykseni koskee käsiä. Rannalla vastaus löytyi kameran hihnasta.',[
+    ('Kymmenen sekuntia aikaa','Asetin kameran jalustalle, käynnistin itselaukaisimen ja kävelin rantakivelle. Ehdin työntää kädet taskuihin, vetää ne takaisin ja ristiä käsivarret. Kuvassa näytin siltä kuin odottaisin myöhässä olevaa bussia.'),
+    ('Pieni tehtävä','Seuraavalla kerralla otin toisen kameran mukaan. Sen hihna oli kiertynyt takin kauluksen alle. Suoristin hihnan, nostin katseen vuonolle ja kuulin sulkimen napsahtavan. Siinä kuvassa hartiani olivat viimein laskeutuneet.'),
+    ('Anna liikkeen jatkua','Kun kuvaan ihmistä työssään, pyydän häntä näyttämään yhden tutun työvaiheen. Meloja säätää liivin, opas taittaa kartan. Kuvaan myös sen hetken, kun kartta on jo taskussa ja katse etsii polun alkua.'),
+    ('Kokeile itse','Tue puhelin vakaasti silmien korkeudelle ja laita ajastin päälle. Ota ensin kuva, jossa katsot suoraan kameraan. Ota sitten toinen, jossa käärit paidan hihat tai kaadat kahvia kuppiin. Vertaa kuvista ensin käsiä, sitten suuta ja hartioita. Kummasta kuvasta tunnistat itsesi?')]),
     ('kuvauslista','Viisi kuvaa, jotka matkailusivusto tarvitsee','Oppaat','meri',
     'Hyvä kuvalista syntyy, kun kuljet asiakkaan reitin ensimmäisestä haaveesta lähtöaamuun.',[
     ('1. Näytä sijainti','Aloita kaukaa. Kuvaa mökki tai lähtölaituri niin, että myös vastaranta näkyy. Kuvasta pitäisi ymmärtää, millaisessa maisemassa päivä alkaa.'),

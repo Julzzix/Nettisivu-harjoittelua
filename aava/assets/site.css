@@ -173,3 +173,8 @@ textarea{resize:vertical}
 .faq a{text-decoration:underline}
 .faq details[open] summary:after{content:'−'}
 .faq summary:after{font-size:23px}
+/* Pidä kasvot mukana vaakarajauksessa. */
+:is(.frame,.wide) img[src$="/aava.webp"]{object-position:center 29%}
+@media(min-width:700px){
+ .posts:has(>a:nth-child(4)):not(:has(>a:nth-child(5))){grid-template-columns:repeat(2,minmax(0,1fr));row-gap:44px}
+}
